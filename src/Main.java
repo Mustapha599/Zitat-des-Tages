@@ -1,7 +1,7 @@
 public class Main {
 
         public static void main(String[] args) {
-            TCPIPConnection tcpipc = new TCPIPConnection("alpha.mike-r.com",17);
+            TCPIPConnection tcpipc = new TCPIPConnection("djxmmx.net",17);
             tcpipc.servernachrichtAusgeben();
         }
     }
